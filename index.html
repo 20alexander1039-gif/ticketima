@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TicketLima | Entradas para eventos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-in">
+      <a class="logo" href="#/" aria-label="TicketLima, inicio">
+        <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+          <path d="M3 8h24v5a2.5 2.5 0 0 0 0 5v5H3v-5a2.5 2.5 0 0 0 0-5z" fill="#F5B921"/>
+          <path d="M11 8v15" stroke="#12263A" stroke-width="1.6" stroke-dasharray="2 2"/>
+        </svg>
+        TicketLima
+      </a>
+      <nav>
+        <a href="#/" data-r="#/">Inicio</a>
+        <a href="#/eventos" data-r="#/eventos">Eventos</a>
+        <a href="#/admin" data-r="#/admin">Administración</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="foot">
+    <div class="container">TicketLima · Proyecto académico de demostración. Las reservas no implican ningún pago real.</div>
+  </footer>
+
+  <!-- Insignia: muestra qué servidor EC2 está respondiendo -->
+  <div id="server-badge" class="badge" title="Servidor que atiende tus solicitudes">Servidor EC2: …</div>
+
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
